@@ -1,3 +1,8 @@
+# **Read Only Notice** 
+This implementation has been deprecated and is now read-only. Starting with [`v2.0.0`](https://pypi.org/project/vid2pdf/2.0.0/) Python wheels are built and published from [`vid2pdf-rs`](https://github.com/sco1/vid2pdf-rs).
+
+---
+
 <p align="center" width="100%">
 <img width="200" src="https://raw.githubusercontent.com/sco1/vid2pdf/refs/heads/main/assets/icon/app_icon.png">
 </p>
